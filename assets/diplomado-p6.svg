@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 240" width="1280" height="240" role="img" aria-labelledby="t">
+  <title id="t">Diplomado en Planificación y Gestión de Proyectos en Primavera P6 — Pontificia Universidad Católica de Valparaíso, 2026</title>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFF7E6"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <style>.f { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }</style>
+  </defs>
+
+  <rect x="1" y="1" width="1278" height="238" rx="18" fill="url(#card)" stroke="#F3D9A4" stroke-width="2"/>
+  <rect x="1" y="1" width="14" height="238" rx="7" fill="#F59E0B"/>
+
+  <!-- Birrete -->
+  <g transform="translate(64,56)">
+    <circle cx="56" cy="56" r="56" fill="#0B1F3A"/>
+    <path d="M56,30 L96,48 L56,66 L16,48 z" fill="#FBBF24"/>
+    <path d="M32,56 V74 C32,84 80,84 80,74 V56 L56,67 z" fill="#FBBF24"/>
+    <path d="M92,50 V74" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="92" cy="78" r="4" fill="#FBBF24"/>
+  </g>
+
+  <g class="f">
+    <text x="210" y="74" font-size="15" font-weight="700" letter-spacing="3" fill="#B45309">DIPLOMADO · 2026</text>
+    <text x="210" y="114" font-size="30" font-weight="800" fill="#0B1F3A">Planificación y Gestión de Proyectos en Primavera P6</text>
+    <text x="210" y="146" font-size="19" fill="#334155">Pontificia Universidad Católica de Valparaíso (PUCV)</text>
+
+    <g font-size="15" font-weight="600">
+      <rect x="210" y="168" width="128" height="34" rx="17" fill="#0B1F3A"/>
+      <text x="274" y="190" fill="#FFFFFF" text-anchor="middle">EDT / WBS</text>
+      <rect x="350" y="168" width="178" height="34" rx="17" fill="#0B1F3A"/>
+      <text x="439" y="190" fill="#FFFFFF" text-anchor="middle">Ruta crítica (CPM)</text>
+      <rect x="540" y="168" width="178" height="34" rx="17" fill="#0B1F3A"/>
+      <text x="629" y="190" fill="#FFFFFF" text-anchor="middle">Recursos y costos</text>
+      <rect x="730" y="168" width="200" height="34" rx="17" fill="#0B1F3A"/>
+      <text x="830" y="190" fill="#FFFFFF" text-anchor="middle">Línea base y avance</text>
+      <rect x="942" y="168" width="110" height="34" rx="17" fill="#F59E0B"/>
+      <text x="997" y="190" fill="#0B1F3A" text-anchor="middle">Curva S</text>
+    </g>
+  </g>
+</svg>
