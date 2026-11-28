@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Felipe Moena — Constructor Civil. Planifico obras con Primavera P6 y las controlo con datos e IA. Diplomado en Primavera P6, PUCV 2026." width="100%">
+<img src="assets/banner.svg" alt="Felipe Moena — Constructor Civil. Planificación y control de proyectos con Primavera P6. Diplomado en Primavera P6, PUCV 2026." width="100%">
 
 <br>
 

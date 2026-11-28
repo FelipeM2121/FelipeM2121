@@ -1,98 +1,120 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="t d">
-  <title id="t">Felipe Moena — Constructor Civil · Planificación de proyectos con Primavera P6</title>
-  <desc id="d">Diplomado en Planificación y Gestión de Proyectos en Primavera P6, PUCV 2026. Ilustración de un programa Gantt con ruta crítica y línea base.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="t">
+  <title id="t">Felipe Moena — Constructor Civil. Planificación y control de proyectos con Primavera P6. Diplomado en Primavera P6, PUCV 2026.</title>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B1F3A"/>
-      <stop offset="1" stop-color="#143D6B"/>
-    </linearGradient>
-    <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
-      <path d="M0,0 L8,4 L0,8 z" fill="#FBBF24"/>
-    </marker>
+    <clipPath id="frame"><rect width="1280" height="400" rx="12"/></clipPath>
     <style>
-      .f { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
-      .lbl { font-size: 13px; fill: #C9D6E8; }
-      .col { font-size: 12px; fill: #7FA6D6; }
+      text { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; }
+      .lbl { font-size: 12px; font-weight: 600; fill: #9CA3AF; letter-spacing: .8px; }
+      .val { font-size: 28px; font-weight: 700; }
+      .sub { font-size: 13px; fill: #9CA3AF; }
+      .ct { font-size: 15px; font-weight: 700; }
+      .cm { font-size: 12px; fill: #9CA3AF; }
+      .ph { font-size: 13px; fill: #374151; }
+      .pv { font-size: 12.5px; fill: #6B7280; }
+      .ax { font-size: 11px; fill: #9CA3AF; }
     </style>
   </defs>
 
-  <rect width="1280" height="400" rx="20" fill="url(#bg)"/>
+  <g clip-path="url(#frame)" fill="#111827">
+    <rect width="1280" height="400" fill="#F8FAFC"/>
 
-  <!-- Texto -->
-  <g class="f">
-    <text x="64" y="80" font-size="16" font-weight="600" letter-spacing="3" fill="#7FB3FF">CONSTRUCTOR CIVIL · PLANIFICACIÓN DE PROYECTOS</text>
-    <text x="64" y="150" font-size="64" font-weight="800" fill="#FFFFFF">Felipe Moena</text>
-    <text x="64" y="196" font-size="25" fill="#DCE6F2">Planifico obras con <tspan font-weight="700" fill="#FBBF24">Primavera P6</tspan></text>
-    <text x="64" y="230" font-size="25" fill="#DCE6F2">y las controlo con datos e IA.</text>
+    <!-- Cabecera -->
+    <rect width="1280" height="84" fill="#FFFFFF"/>
+    <line x1="0" y1="84" x2="1280" y2="84" stroke="#E5E7EB"/>
+    <g transform="translate(28,17) scale(1.39)">
+      <rect width="36" height="36" rx="8" fill="#2563EB"/>
+      <path d="M8 28 L18 10 L28 28 Z" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M13 28v-7h10v7" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"/>
+      <rect x="15" y="22" width="6" height="6" rx="0.5" fill="#FFFFFF" opacity="0.9"/>
+    </g>
+    <text x="96" y="44" font-size="26" font-weight="700">Felipe Moena — Constructor Civil</text>
+    <text x="97" y="68" font-size="15" fill="#9CA3AF">Planificación y control de proyectos · Primavera P6 · PMBOK</text>
 
-    <rect x="64" y="252" width="470" height="40" rx="20" fill="#F59E0B"/>
-    <text x="299" y="278" font-size="16" font-weight="800" letter-spacing="1" fill="#0B1F3A" text-anchor="middle">DIPLOMADO EN PRIMAVERA P6 · PUCV 2026</text>
+    <rect x="794" y="27" width="146" height="30" rx="15" fill="#D1FAE5"/>
+    <text x="867" y="47" font-size="14" font-weight="600" fill="#065F46" text-anchor="middle">Santiago, Chile</text>
+    <rect x="952" y="27" width="300" height="30" rx="15" fill="#FEF3C7"/>
+    <text x="1102" y="47" font-size="14" font-weight="600" fill="#92400E" text-anchor="middle">Diplomado Primavera P6 · PUCV 2026</text>
 
-    <text x="64" y="350" font-size="30" font-weight="800" fill="#FFFFFF">15+</text>
-    <text x="64" y="372" font-size="14" fill="#9FB8D6">años en proyectos</text>
-    <text x="244" y="350" font-size="30" font-weight="800" fill="#FFFFFF">420 MW</text>
-    <text x="244" y="372" font-size="14" fill="#9FB8D6">planta fotovoltaica</text>
-    <text x="444" y="350" font-size="30" font-weight="800" fill="#FFFFFF">Metro L6</text>
-    <text x="444" y="372" font-size="14" fill="#9FB8D6">y Hospital Buin Paine</text>
+    <!-- KPIs -->
+    <rect x="0" y="85" width="1280" height="103" fill="#FFFFFF"/>
+    <line x1="0" y1="188" x2="1280" y2="188" stroke="#E5E7EB"/>
+    <rect x="0" y="85" width="256" height="4" fill="#2563EB"/>
+    <rect x="256" y="85" width="256" height="4" fill="#F59E0B"/>
+    <rect x="512" y="85" width="256" height="4" fill="#EF4444"/>
+    <rect x="768" y="85" width="256" height="4" fill="#6B7280"/>
+    <rect x="1024" y="85" width="256" height="4" fill="#8B5CF6"/>
+    <g stroke="#F3F4F6">
+      <line x1="256" y1="89" x2="256" y2="188"/><line x1="512" y1="89" x2="512" y2="188"/>
+      <line x1="768" y1="89" x2="768" y2="188"/><line x1="1024" y1="89" x2="1024" y2="188"/>
+    </g>
+
+    <text class="lbl" x="24" y="116">EXPERIENCIA</text>
+    <text class="val" x="24" y="152" fill="#2563EB">15+ años</text>
+    <text class="sub" x="24" y="176">Construcción, energía y telecom</text>
+
+    <text class="lbl" x="280" y="116">DIPLOMADO PRIMAVERA P6</text>
+    <text class="val" x="280" y="152" fill="#F59E0B">PUCV 2026</text>
+    <text class="sub" x="280" y="176">Planificación y gestión de proyectos</text>
+
+    <text class="lbl" x="536" y="116">MAYOR PROYECTO</text>
+    <text class="val" x="536" y="152" fill="#EF4444">420 MW</text>
+    <text class="sub" x="536" y="176">Plantas fotovoltaicas Enel</text>
+
+    <text class="lbl" x="792" y="116">INFRAESTRUCTURA</text>
+    <text class="val" x="792" y="152" fill="#374151">Metro L6</text>
+    <text class="sub" x="792" y="176">Piques, galerías y túneles</text>
+
+    <text class="lbl" x="1048" y="116">HH PLANIFICADAS</text>
+    <text class="val" x="1048" y="152" fill="#8B5CF6">25.174</text>
+    <text class="sub" x="1048" y="176">Programa Galpón Minero en P6</text>
+
+    <!-- Tarjeta: Curva S -->
+    <rect x="24.5" y="200.5" width="736" height="184" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text class="ct" x="44" y="226">Curva S — PV Planificado Acumulado</text>
+    <text class="cm" x="740" y="226" text-anchor="end">Galpón Minero · BAC CLP 1.012M</text>
+    <g stroke="#F3F4F6">
+      <line x1="64" y1="252" x2="740" y2="252"/><line x1="64" y1="306" x2="740" y2="306"/><line x1="64" y1="360" x2="740" y2="360"/>
+    </g>
+    <line x1="64" y1="252" x2="740" y2="252" stroke="#EF4444" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <g transform="translate(64,243.5) scale(0.878,0.863)">
+      <path d="M0,133.41L45.29,130.68L90.59,126.63L135.88,124.86L181.18,120.18L226.47,115.38L271.76,104.79L317.06,87.72L362.35,76.58L407.65,67.11L452.94,55.94L498.24,39.42L543.53,26.62L588.82,16.84L634.12,11.74L679.41,10.3L724.71,9.89L770,9.87L770,135L0,135Z" fill="#2563EB" fill-opacity=".08"/>
+      <path d="M0,133.41L45.29,130.68L90.59,126.63L135.88,124.86L181.18,120.18L226.47,115.38L271.76,104.79L317.06,87.72L362.35,76.58L407.65,67.11L452.94,55.94L498.24,39.42L543.53,26.62L588.82,16.84L634.12,11.74L679.41,10.3L724.71,9.89L770,9.87" fill="none" stroke="#2563EB" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>
+    </g>
+    <text class="ax" x="64" y="376">Jun</text>
+    <text class="ax" x="234" y="376">Jul</text>
+    <text class="ax" x="410" y="376">Ago</text>
+    <text class="ax" x="587" y="376">Sep</text>
+
+    <!-- Tarjeta: Desglose por fase -->
+    <rect x="776.5" y="200.5" width="479" height="184" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text class="ct" x="796" y="226">Desglose por fase</text>
+    <text class="cm" x="1236" y="226" text-anchor="end">199 actividades · 119 días</text>
+
+    <g>
+      <circle cx="800" cy="258" r="5" fill="#93C5FD"/><text class="ph" x="814" y="262">Ingeniería</text>
+      <rect x="960" y="254" width="180" height="8" rx="4" fill="#F3F4F6"/><rect x="960" y="254" width="25.9" height="8" rx="4" fill="#93C5FD"/>
+      <text class="pv" x="1236" y="262" text-anchor="end">CLP 51,2M</text>
+
+      <circle cx="800" cy="279" r="5" fill="#6EE7B7"/><text class="ph" x="814" y="283">Obras civiles</text>
+      <rect x="960" y="275" width="180" height="8" rx="4" fill="#F3F4F6"/><rect x="960" y="275" width="108.5" height="8" rx="4" fill="#6EE7B7"/>
+      <text class="pv" x="1236" y="283" text-anchor="end">CLP 216,6M</text>
+
+      <circle cx="800" cy="300" r="5" fill="#FCA5A5"/><text class="ph" x="814" y="304">Estructura metálica</text>
+      <rect x="960" y="296" width="180" height="8" rx="4" fill="#F3F4F6"/><rect x="960" y="296" width="180" height="8" rx="4" fill="#FCA5A5"/>
+      <text class="pv" x="1236" y="304" text-anchor="end">CLP 359,7M</text>
+
+      <circle cx="800" cy="321" r="5" fill="#C4B5FD"/><text class="ph" x="814" y="325">Instalaciones</text>
+      <rect x="960" y="317" width="180" height="8" rx="4" fill="#F3F4F6"/><rect x="960" y="317" width="100.4" height="8" rx="4" fill="#C4B5FD"/>
+      <text class="pv" x="1236" y="325" text-anchor="end">CLP 200,0M</text>
+
+      <circle cx="800" cy="342" r="5" fill="#FCD34D"/><text class="ph" x="814" y="346">Equipamiento</text>
+      <rect x="960" y="338" width="180" height="8" rx="4" fill="#F3F4F6"/><rect x="960" y="338" width="79.1" height="8" rx="4" fill="#FCD34D"/>
+      <text class="pv" x="1236" y="346" text-anchor="end">CLP 158,0M</text>
+
+      <circle cx="800" cy="363" r="5" fill="#D1D5DB"/><text class="ph" x="814" y="367">Gestión</text>
+      <rect x="960" y="359" width="180" height="8" rx="4" fill="#F3F4F6"/><rect x="960" y="359" width="13.2" height="8" rx="4" fill="#D1D5DB"/>
+      <text class="pv" x="1236" y="367" text-anchor="end">CLP 26,8M</text>
+    </g>
   </g>
-
-  <!-- Panel Gantt -->
-  <g class="f">
-    <rect x="740" y="40" width="500" height="320" rx="16" fill="#0E2A4D" stroke="#24507F"/>
-    <text x="764" y="72" font-size="14" font-weight="600" fill="#7FB3FF">Programa maestro · Línea base vs. real</text>
-
-    <g class="col">
-      <text x="878" y="98">M1</text><text x="937" y="98">M2</text><text x="996" y="98">M3</text>
-      <text x="1055" y="98">M4</text><text x="1114" y="98">M5</text><text x="1173" y="98">M6</text>
-    </g>
-    <g stroke="#1E4573" stroke-width="1">
-      <line x1="860" y1="106" x2="860" y2="320"/><line x1="919" y1="106" x2="919" y2="320"/>
-      <line x1="978" y1="106" x2="978" y2="320"/><line x1="1037" y1="106" x2="1037" y2="320"/>
-      <line x1="1096" y1="106" x2="1096" y2="320"/><line x1="1155" y1="106" x2="1155" y2="320"/>
-      <line x1="1214" y1="106" x2="1214" y2="320"/>
-    </g>
-
-    <g class="lbl">
-      <text x="764" y="138">Ingeniería</text>
-      <text x="764" y="178">Obras civiles</text>
-      <text x="764" y="218">Montaje</text>
-      <text x="764" y="258">Instalaciones</text>
-      <text x="764" y="298">Entrega</text>
-    </g>
-
-    <!-- Línea base -->
-    <g fill="#5B7290">
-      <rect x="860" y="146" width="90" height="4" rx="2"/>
-      <rect x="930" y="186" width="130" height="4" rx="2"/>
-      <rect x="1040" y="226" width="100" height="4" rx="2"/>
-      <rect x="990" y="266" width="130" height="4" rx="2"/>
-      <rect x="1140" y="306" width="40" height="4" rx="2"/>
-    </g>
-    <!-- Barras reales -->
-    <rect x="860" y="126" width="100" height="16" rx="4" fill="#3B82F6"/>
-    <rect x="940" y="166" width="140" height="16" rx="4" fill="#F59E0B"/>
-    <rect x="1060" y="206" width="100" height="16" rx="4" fill="#F59E0B"/>
-    <rect x="1000" y="246" width="130" height="16" rx="4" fill="#3B82F6"/>
-    <rect x="1160" y="286" width="40" height="16" rx="4" fill="#F59E0B"/>
-    <path d="M1214,286 l8,8 l-8,8 l-8,-8 z" fill="#FFFFFF"/>
-
-    <!-- Dependencias -->
-    <g fill="none" stroke="#FBBF24" stroke-width="1.5" marker-end="url(#arr)">
-      <path d="M960,134 H970 V156 H932 V174 H938"/>
-      <path d="M1080,174 H1090 V196 H1052 V214 H1058"/>
-      <path d="M1160,214 H1170 V276 H1152 V294 H1158"/>
-    </g>
-
-    <!-- Hoy -->
-    <line x1="1108" y1="106" x2="1108" y2="320" stroke="#F87171" stroke-width="1.5" stroke-dasharray="4 4"/>
-    <text x="1112" y="118" font-size="11" fill="#F87171">Hoy</text>
-
-    <!-- Leyenda -->
-    <rect x="764" y="334" width="12" height="12" rx="2" fill="#F59E0B"/>
-    <text x="782" y="345" font-size="12" fill="#C9D6E8">Ruta crítica</text>
-    <rect x="874" y="338" width="20" height="4" rx="2" fill="#5B7290"/>
-    <text x="900" y="345" font-size="12" fill="#C9D6E8">Línea base</text>
-    <rect x="980" y="334" width="12" height="12" rx="2" fill="#3B82F6"/>
-    <text x="998" y="345" font-size="12" fill="#C9D6E8">Actividad</text>
-  </g>
+  <rect x=".5" y=".5" width="1279" height="399" rx="12" fill="none" stroke="#E5E7EB"/>
 </svg>
