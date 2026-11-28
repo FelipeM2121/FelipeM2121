@@ -23,4 +23,4 @@ Construyo herramientas de **datos e inteligencia artificial para construcción, 
 
 ## 📫 Contacto
 
-[Portafolio](https://felipe-moena-portfolio.netlify.app/)
+[Portafolio](https://felipe-moena-portfolio-o6un.vercel.app/)
